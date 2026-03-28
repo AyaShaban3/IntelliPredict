@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Predictor Demo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      color: #333;
+    }
+    h1 {
+      color: #0073b1;
+    }
+    .container {
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    input {
+      padding: 10px;
+      width: 200px;
+      margin-right: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    button {
+      padding: 10px 15px;
+      border: none;
+      border-radius: 5px;
+      background-color: #0073b1;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #005580;
+    }
+    .result {
+      margin-top: 20px;
+      font-weight: bold;
+      font-size: 18px;
+    }
+    .footer {
+      margin-top: 20px;
+      font-size: 14px;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>AI Predictor Demo</h1>
+    <p>Enter some data and see the AI prediction:</p>
+    <input type="text" id="inputData" placeholder="Type something..." />
+    <button onclick="predict()">Predict</button>
+    <div class="result" id="result"></div>
+    <div class="footer">This is a demo AI project built by me during my IT studies.</div>
+  </div>
+
+  <script>
+    function predict() {
+      const input = document.getElementById('inputData').value;
+      if (!input) {
+        alert('Please enter some input!');
+        return;
+      }
+      // Fake AI prediction
+      const predictions = ['High Potential', 'Low Risk', 'Neads Improvment', 'Strong Result', 'Promising'];
+      const randomPrediction = predictions[Math.floor(Math.random() * predictions.length)];
+      document.getElementById('result').innerText = `Prediction: ${randomPrediction}`;
+    }
+  </script>
+</body>
+</html>
